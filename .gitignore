@@ -54,11 +54,9 @@ uploads/*
 !uploads/.gitkeep
 
 # Environments & secrets
-.env
 *.env
 
 # IDEs and editors
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -67,3 +65,5 @@ uploads/*
 # Operating System
 .DS_Store
 Thumbs.db
+node_modules
+config.bat
